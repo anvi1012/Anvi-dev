@@ -113,7 +113,7 @@ function Navbar() {
       </nav>
 
       <div className="nav-actions">
-        <a className="nav-resume" href="/resume.pdf" download>
+        <a className="nav-resume" href="/Anvesha_CV" download>
           Resume <Download size={15} />
         </a>
         <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle menu">
@@ -179,7 +179,7 @@ function Hero() {
           transition={{ delay: .6 }}
         >
           <a href="https://github.com/" target="_blank" rel="noreferrer"><Github size={18} /></a>
-          <a href="https://linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={18} /></a>
+          <a href="s" target="_blank" rel="noreferrer"><Linkedin size={18} /></a>
           <a href="mailto:your.email@example.com"><Mail size={18} /></a>
         </motion.div>
       </div>
