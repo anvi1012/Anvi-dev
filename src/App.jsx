@@ -113,7 +113,7 @@ function Navbar() {
       </nav>
 
       <div className="nav-actions">
-        <a className="nav-resume" href="/Anvesha_CV" download>
+        <a className="nav-resume" href="./Anvesha_CV" download>
           Resume <Download size={15} />
         </a>
         <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle menu">
